@@ -1,15 +1,12 @@
-1. 서비스
+# TEAM "혜혜효효"
 
-- [요구사항 기술서]()
-- [프로젝트 구조도]()
-- [API 명세]()
+### 소개
 
-2. 규칙
+패스트 캠퍼스 파이널 프로젝트에 대비하는 해커톤 프로젝트로, 1개월 동안 배운 react, redux를 이용하여 크롬 확장 프로그램인 momentum을 클론합니다.
 
-- [그라운드 룰]()
-- [컨벤션]()
+### 팀원
 
-3. 회의
+|김효성|박혜준|이효형|장지혜|
+|---|---|---|---|
+|[hyorard-b](https://github.com/hyorard-b)|[margu31](https://github.com/margu31)|[lhhyung91](https://github.com/lhhyung91)|[jjhstoday](https://github.com/jjhstoday)|
 
-- [회의]()
-- [스크럼]()
