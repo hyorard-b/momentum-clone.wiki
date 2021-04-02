@@ -1,6 +1,7 @@
 1. 서비스
 
 - [요구사항 기술서](https://github.com/hyorard-b/momentum-clone/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B8%B0%EC%88%A0%EC%84%9C)
+- [기술 스택]()
 - [프로젝트 구조도]()
 - [API 명세]()
 
