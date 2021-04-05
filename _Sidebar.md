@@ -2,7 +2,7 @@
 
 - [요구사항 기술서](https://github.com/hyorard-b/momentum-clone/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B8%B0%EC%88%A0%EC%84%9C)
 - [기술 스택](https://github.com/hyorard-b/momentum-clone/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
-- [프로젝트 구조도]()
+- [프로젝트 구조도](https://github.com/hyorard-b/momentum-clone/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0%EB%8F%84)
 
 2. 규칙
 
