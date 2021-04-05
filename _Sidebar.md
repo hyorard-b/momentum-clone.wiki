@@ -1,16 +1,10 @@
 1. 서비스
 
 - [요구사항 기술서](https://github.com/hyorard-b/momentum-clone/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B8%B0%EC%88%A0%EC%84%9C)
-- [기술 스택]()
+- [기술 스택](https://github.com/hyorard-b/momentum-clone/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [프로젝트 구조도]()
-- [API 명세]()
 
 2. 규칙
 
 - [그라운드 룰](https://github.com/hyorard-b/momentum-clone/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [컨벤션](https://github.com/hyorard-b/momentum-clone/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
-
-3. 회의
-
-- [회의]()
-- [스크럼]()
